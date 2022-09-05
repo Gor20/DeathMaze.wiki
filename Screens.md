@@ -1,1 +1,5 @@
 ![](https://github.com/Gor20/DeathMaze/blob/master/Screens/DeathMaze1.png)
+![](https://github.com/Gor20/DeathMaze/blob/master/Screens/DeathMaze2.png)
+![](https://github.com/Gor20/DeathMaze/blob/master/Screens/DeathMaze3.png)
+![](https://github.com/Gor20/DeathMaze/blob/master/Screens/DeathMaze4.png)
+![](https://github.com/Gor20/DeathMaze/blob/master/Screens/DeathMaze5.png)
