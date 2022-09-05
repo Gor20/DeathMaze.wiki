@@ -1,1 +1,1 @@
-Welcome to the DeathMaze wiki!
+Please, check page named "screens"
